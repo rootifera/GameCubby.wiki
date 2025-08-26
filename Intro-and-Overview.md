@@ -9,9 +9,9 @@ Let's talk about the application itself. The logic and the aim is simple, we hav
 In this case we would have our library showing:
 
 FIFA 96: Shelf > Box One > Order:1\
-FIFA 97: Shelf > Box One > Order:2
-NBA Live 96: Shelf > Box Two > Order:1
-NBA Live 97: Shelf > Box Two > Order:2
-NBA Live 98: Shelf > Box Two > Order:3
+FIFA 97: Shelf > Box One > Order:2\
+NBA Live 96: Shelf > Box Two > Order:1\
+NBA Live 97: Shelf > Box Two > Order:2\
+NBA Live 98: Shelf > Box Two > Order:3\
 
 This way we exactly know where a game is. The game metadata is coming from IGDB API, so mostly you will not need to enter a lot of data manually. Mainly the location, tags, condition and the order. These are all optional, if you don't care about the location but you just want to know what games you have, this will still work. Although, you'll see Library Health would complain about games without locations, tags etc. I will give you more details in Adding a Game section. If the game has not found in the IGDB database, you have an option to use Add Custom Game and enter the game information manually. 
