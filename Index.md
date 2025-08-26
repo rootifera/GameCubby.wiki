@@ -8,8 +8,9 @@ Welcome to the GameCubby wiki!
 - Updating a game
 - Deleting a game
 - Sync metadata
+- Searching games
 - File Manager
--- File sync
+- File sync
 - Data Export
 - Backup and Restore
 - Updating
