@@ -8,7 +8,7 @@ Let's talk about the application itself. The logic and the aim is simple, we hav
 
 In this case we would have our library showing:
 
-FIFA 96: Shelf > Box One > Order:1\n
+FIFA 96: Shelf > Box One > Order:1\
 FIFA 97: Shelf > Box One > Order:2
 NBA Live 96: Shelf > Box Two > Order:1
 NBA Live 97: Shelf > Box Two > Order:2
