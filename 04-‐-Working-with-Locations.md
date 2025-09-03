@@ -39,6 +39,6 @@ Deleting a location however, is a little more complicated. You can't delete a lo
 
 ## Bulk Change Location
 
-This is a tool for moving a group of games from one location to another. You select the source location (for example CD Tower > 01) and then select the target Location (For example Kallax > 5 > D > Back Left) and click Migrate Games. This will take all the games from the source and set their location as the target. You can use this for moving games in bulk or if you want to delete a location, you can move the games into a temporary location without losing their order and then migrate them back into your new setup. 
+This is a tool for moving a group of games from one location to another. You select the source location (for example CD Tower > 01) and then select the target Location (For example Kallax > 5 > D > Front) and click Migrate Games. This will take all the games from the source and set their location as the target. You can use this for moving games in bulk or if you want to delete a location, you can move the games into a temporary location without losing their order and then migrate them back into your new setup. 
 
 ![alt](https://i.gyazo.com/b31b5ea295f4d1ef47739642156b3104.png)
