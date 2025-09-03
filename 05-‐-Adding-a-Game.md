@@ -1,3 +1,5 @@
+One of the primary function of this project, adding games into your library. I would like to point out something important first. If you have multiple copies of the same game, this application expects you to enter all of them. For example, if you have three copies of Diablo, then you will enter that three times, since they are three separate physical items, in different conditions, taking three spaces in your locations. 
+
 There are two ways of adding a game. Either you will search and find the game via GameCubby's IGDB integration or you will manually add the game. Let's look into IGDB way first.
 
 ## IGDB
