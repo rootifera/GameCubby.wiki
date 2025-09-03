@@ -28,3 +28,14 @@ And finally at the bottom of the page you can see all the manual and automated b
 
 ![alt](https://i.gyazo.com/4c9c1b8c47806da853e9b9c8791e8ef1.png)
 
+## Restore Database
+
+In this page you can restore to an existing backup. The backup file must be in the storage. So if you have a manual backup that you downloaded and restore to that one, you would need to upload the storage/backups folder.
+
+Otherwise, the process is very simple. First you will need to activate the maintenance mode. This will block API from accessing the database. During the maintenance window please do not navigate away from the Restore Database page, but if you do you can always go back in your browser and access the page. While the maintenance mode is enabled all other pages will display a maintenance notification. 
+
+Once the maintenance mode is enabled then you can select a backup to restore from the file list in the middle and click restore. Here you also have an option to take a final backup before the restore. This is auto-enabled and I'd recommend keeping it enabled, just in case. 
+
+Finally, when the backup restoration is complete, you can disable the maintenance mode and use the application as normal. 
+
+In some cases you might need to restart the application but in most cases everything should work as normal. You might still see some old data because of the browser cache but it should refresh quickly. 
