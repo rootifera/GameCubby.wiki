@@ -6,7 +6,11 @@ https://docs.docker.com/engine/install/
 
 So far I've been running everything on Debian 12 and 13, both works without any known issues.
 
-# .env File Configuration
+## Downloading 
+
+``git clone https://github.com/rootifera/GameCubby.git``
+
+## .env File Configuration
 
 This is a fairly simple and straight forward file. 
 
