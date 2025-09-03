@@ -2,7 +2,7 @@ Occasionally I will fix bugs and add or improve features. When a new version is 
 
 ![alt](https://i.gyazo.com/5380a4db6825c0a91538b5f613709e2c.png)
 
-Please check the GitHub page as well — I’ll usually release some kind of update log where you can see what was changed.  
+Please check the GitHub page as well, I’ll usually release some kind of update log where you can see what was changed.  
 
 ## Updating the Application
 
