@@ -16,4 +16,4 @@ Welcome to the GameCubby wiki!
 12 - Data Export\
 13 - Backup and Restore\
 14 - Updating\
-15 - Server Migration\
+15 - Server Migration
