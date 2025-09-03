@@ -5,11 +5,8 @@ Just like any other database application, you will need to backup your database 
 The backup options are set in the .env file. 
 
 AUTOBACKUPS (yes/no): This will enable automated daily backups.
-
 CLEAR_MANUAL_BACKUPS (yes/no): If you set this to yes, your manual backups will be deleted after the retention days.
-
 BACKUP_RETENTION_DAYS(days in number): Sets how long the backups files will be kept.
-
 BACKUP_TIME(HH:MM): Sets when the database backup will be taken. This is in UTC (I'm not 100% sure).
 
 
