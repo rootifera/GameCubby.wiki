@@ -2,18 +2,18 @@ Welcome to the GameCubby wiki!
 
 ## Content
 
-- Intro and Overview
-- Installation
-- First run
-- Working with Locations
-- Adding a game
-- Updating a game
-- Deleting a game
-- Sync metadata
-- Searching games
-- File Manager
-- File sync
-- Data Export
-- Backup and Restore
-- Updating
-- Server Migration 
+01 - Intro and Overview
+02 - Installation
+03 - First run
+04 - Working with Locations
+05 - Adding a game
+06 - Updating a game
+07 - Deleting a game
+08 - Sync metadata
+09 - Searching games
+10 - File Manager
+11 - File sync
+12 - Data Export
+13 - Backup and Restore
+14 - Updating
+15 - Server Migration 
