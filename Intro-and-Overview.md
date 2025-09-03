@@ -12,7 +12,7 @@ First of all, I made this application for myself, based on how I manage my own c
 
 ## The Core Idea
 
-The logic and aim are simple: we have games in our collection, and we want to know **where everything is** as well as **what games we own**.  
+The logic and aim are simple: we have games in our collection, and we want to know **where everything is** as well as **what games we own**.  Plus, we want to manage patches, game save files, screenshots and other files relevant to each game. 
 
 For example:  
 - We have a shelf.  
