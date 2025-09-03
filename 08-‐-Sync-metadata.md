@@ -1,19 +1,21 @@
-This feature is updating game metadata from IGDB. 
+This feature updates game metadata from IGDB.  
 
 There are three options:
 
-- Select a specific game to update
-- Refresh all (only if outdated)
-- Force refresh all
+- Select a specific game to update  
+- Refresh all (only if outdated)  
+- Force refresh all  
 
-## Select a specific game to update:
+![alt](https://i.gyazo.com/df3de3c79b84123598455f100efc88c1.png)
 
-You can use the search bar to search for a game and in the search results you can click "Refresh metadata" of a game. This will trigger an update request. If IGDB data is newer than we have, then the metadata will be updated, otherwise nothing would change. 
+## Select a Specific Game to Update
 
-## Refresh all (only if outdated):
+Use the search bar to find a game, and in the results click **Refresh metadata** for that game. This will trigger an update request. If IGDB has newer data than what is currently stored, the metadata will be updated. Otherwise, nothing will change.  
 
-This will go through every game in your library and check them one by one against IGDB, any outdated will be updated from IGDB. Unless you really have to, please don't use. I manually slowed this down to match rate limits of IGDB but still you might get rate limited.
+## Refresh All (Only if Outdated)
 
-## Force refresh all:
+This will go through every game in your library and check each one against IGDB. Any outdated entries will be updated. Unless you really need to, try not to use this option. I manually slowed it down to stay within IGDB’s rate limits, but you might still get rate-limited.  
 
-The name says it all. This will force update everything. 
+## Force Refresh All
+
+The name says it all. This will force update everything.  
