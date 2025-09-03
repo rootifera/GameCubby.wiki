@@ -42,7 +42,7 @@ This way, we know exactly where each game is.
 ## Metadata and Custom Games
 
 Game metadata comes from the **IGDB API**, so most of the time you won't
-need to enter much manually. The main fields you may want to set are:\
+need to enter much manually. The main fields you may want to set are:
 - **Location**
 - **Tags**
 - **Condition**
