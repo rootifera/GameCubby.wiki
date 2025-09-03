@@ -12,8 +12,7 @@ Welcome to the GameCubby wiki!
 08 - Sync metadata\
 09 - Searching games\
 10 - File Manager\
-11 - File sync\
-12 - Data Export\
-13 - Backup and Restore\
-14 - Updating\
-15 - Server Migration
+11 - Data Export\
+12 - Backup and Restore\
+13 - Updating\
+14 - Server Migration
