@@ -13,3 +13,20 @@ You can also use year, platform and tags in your search.
 On the search results you can hover over a game cover image to get location information of this game without accessing the game details page.
 
 ![alt](https://i.gyazo.com/e8e314162503703835ef37be8516b342.png)
+
+## Advanced Search:
+
+As you would expect, this is where advanced search happens. You can search anything and everything about a game, games, collections, games with a specific tag. You can also use "match" system for more detailed searches. 
+
+### Match system: 
+
+There are three match options, any - all - exact. 
+
+Let's say we selected two Genres: Adventure, Puzzle
+
+**Any:** Will bring any game if they have at least one of these genres. There can be more genres attached to the games, they will be ignored. 
+**All:** Will bring any game with both Adventure and Puzzle genres. There can be more genres attached to the games, they will be ignored. 
+**Exact:** Will bring any game with exactly Adventure and Puzzle genres. There can be **no** more genres attached to the games.  
+
+This applies to all other search functionality with Match system. They work identical. 
+
