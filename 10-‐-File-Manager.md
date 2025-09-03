@@ -27,3 +27,15 @@ IGDB:
 Custom Games:
 
 ![alt](https://i.gyazo.com/fb288186277764e800ec02dbeda62f58.png)
+
+## Manual File Sync
+
+If you upload files directly into the game directory in the filesystem, you can use this button to search for the missing files. The files found will be labelled as FILE FOUND!. You can use Edit Label function to edit your file labels. 
+
+![alt](https://i.gyazo.com/f5a9392414a9cd06012d44472e5929b4.png)
+
+This function would be used rarely but if you have very large ISO files and you want to upload them manually, this would be very helpful. You need to make sure that you upload the files into relevant folders. 
+
+![alt](https://i.gyazo.com/cf45f5ff80e9f17987a540dbff85d4e3.png)
+
+
