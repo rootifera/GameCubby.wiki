@@ -2,7 +2,7 @@
 
 This application uses the IGDB API for populating game data. You will
 need a free Twitch account (yeah, sorry). Please follow the instructions
-in their documentation---it's an easy process. You will receive a
+in their documentation, it's an easy process. You will receive a
 **Client ID** and a **Secret**.
 
 https://api-docs.igdb.com/#getting-started
