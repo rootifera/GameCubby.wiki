@@ -1,21 +1,23 @@
-About updating game, we have one important thing. If you added a game using IGDB data, then you won't be able to edit any of the information coming from IGDB. This is by design, I wanted it to work that way. So when you go to the Game Management -> Update and search for a game you added from IGDB you will see a screen similar to that:
+When updating a game, there is one important detail: if you added a game using IGDB data, you will not be able to edit any of the information that comes directly from IGDB. This is intentional, it’s how I designed it.  
+
+So, when you go to **Game Management -> Update** and search for a game you added from IGDB, you will see a screen like this:
 
 ![alt](https://i.gyazo.com/416f29a025f15f53b158525c31421088.png)
 
-You can still update
+You can still update the following fields:
 
-- Location
-- Order
-- Platforms
-- Tags
-- Condition
+- Location  
+- Order  
+- Platforms  
+- Tags  
+- Condition  
 
-In some cases you will find a game on IGDB but it won't have the right platform listed. You can add that game without a platform and then come here and update the platform as you like. 
+In some cases, you may find a game on IGDB but the correct platform is not listed. In that case, you can add the game without a platform and then update it here to set the platform manually.  
 
-For custom games you will have every option enabled and you can fully edit them. 
+For custom games, all options are enabled and you can fully edit them.  
 
-## Updating a game from game detail page:
+## Updating a Game from the Detail Page
 
-You can get to the update form directly from a game's detail page. This edit button will only be available if you are logged in.
+You can also access the update form directly from a game's detail page. The edit button will only appear if you are logged in.  
 
 ![alt](https://i.gyazo.com/221f712ec9ab98a33d302f4faabbffef.png)
