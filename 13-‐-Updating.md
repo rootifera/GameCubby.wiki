@@ -7,3 +7,5 @@ Please check the github page, probably I would release some sort up update log, 
 ## Updating the Application:
 
 If you wish to update, you can call update.sh script in the root directory of GameCubby. This will pull the new containers and start the application. I would highly recommend taking a backup of your database before updating your application, just in case something breaks.
+
+![alt](https://i.gyazo.com/e349ac28ace9a82b8d073bfb1d248396.png)
