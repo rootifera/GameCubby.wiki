@@ -4,7 +4,7 @@ Welcome to the GameCubby wiki!
 
 01 - Intro and Overview\
 02 - Installation\
-03 - First run\
+03 - First run and IGDB API Key\
 04 - Working with Locations\
 05 - Adding a game\
 06 - Updating a game\
