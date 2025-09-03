@@ -31,3 +31,11 @@ This is games condition from 1 to 10. It's optional. If you want to keep track o
 This is related to the Location. If you want to know the exact location of a game you can use this. For example CD Tower > 03 > Order: 5 would be the CD from the 5th from the top.
 
 ![alt](https://i.gyazo.com/09f398305cb8cc2b81b18d9cea067e8e.png)
+
+## Custom Game
+
+Custom game is required when you can't find a game in IGDB. It is rare but definitely happens. Form itself is fairly clear.
+
+![alt](https://i.gyazo.com/e9a63c46e84861cb1e2521e9dcdeb247.png)
+
+Minimum you need is the game name. Rest is optional. It's up to you how tidy you want to keep your library. The platforms, Modes, Genres, Player Perspectives, Collection and Companies are coming from IGDB data and they are unfortunately uneditable. You can't add or remove any of those. So if hat you look for isn't there when you are adding your custom game, I'd recommend either leaving it blank or picking something close enough. 
