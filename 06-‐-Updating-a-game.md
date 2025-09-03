@@ -21,3 +21,9 @@ For custom games, all options are enabled and you can fully edit them.
 You can also access the update form directly from a game's detail page. The edit button will only appear if you are logged in.  
 
 ![alt](https://i.gyazo.com/221f712ec9ab98a33d302f4faabbffef.png)
+
+## Updating a Custom Game
+
+You will have exactly the same update form, but this time everything will be editable.  
+
+![alt](https://i.gyazo.com/c71ef7942545483b7d41c027ae2b2e35.png)
