@@ -38,4 +38,6 @@ This function would be used rarely but if you have very large ISO files and you 
 
 ![alt](https://i.gyazo.com/cf45f5ff80e9f17987a540dbff85d4e3.png)
 
+In this example you can see the IGDB ID 289, which belongs to Age of Empires (you can get that information from game's detail page). I uploaded aoe1.iso into the disc_images folder and then clicked "Sync Files for This Game". 
+
 
