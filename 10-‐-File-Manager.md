@@ -1,4 +1,4 @@
-# Managing Files
+## Managing Files
 
 This application comes with a file management support where you can upload files related to your games. You can access this feature by Admin Menu -> File Manager. Here you can see the standard search facility. 
 
