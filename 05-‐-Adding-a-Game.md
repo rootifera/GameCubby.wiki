@@ -6,7 +6,7 @@ This is the fastest way of adding a game. You can use the search box under IGDB 
 
 ![alt](https://i.gyazo.com/a50e0ae15855876c2fe802e3e7bda494.png)
 
-Once you finish searching and found your game, if you wish to add the game into your library, you can click view or the game's name or cover image. This will bring a short form. In the form you will have a description of the game you are adding and few things to select. 
+Once you finish searching and found your game, if you wish to add the game into your library, you can click view or the game's name or cover image. This will bring a short form. In the form you will have a description of the game you are adding and few things to select. These are all optional, however I recommend selecting Platform. 
 
 **Platform:**
 
