@@ -39,3 +39,5 @@ Once the maintenance mode is enabled then you can select a backup to restore fro
 Finally, when the backup restoration is complete, you can disable the maintenance mode and use the application as normal. 
 
 In some cases you might need to restart the application but in most cases everything should work as normal. You might still see some old data because of the browser cache but it should refresh quickly. 
+
+![alt](https://i.gyazo.com/3a44ce3870fa43e04ff00bd54c4f809f.png)
