@@ -10,3 +10,11 @@ This option takes a backup of your current database, name it as "backup_gamecubb
 
 This option takes a backup directly into the applications storage. This is often useful when you are planning to make a big change or delete some games. You can take a backup here, and if things go wrong you can quickly restore the database. 
 
+At the top of this page you will see a button called "Ensure maintenance user". This is for creating the database backup user. Normally this user gets created automatically but in some occasions it might be missing. If you are having trouble creating backups please use this button first and then click Start Backup. 
+
+Once you start the backup process, you will see some log output in the middle section of the page. 
+
+And finally at the bottom of the page you can see all the manual and automated backups in the application storage. 
+
+![alt](https://i.gyazo.com/4c9c1b8c47806da853e9b9c8791e8ef1.png)
+
