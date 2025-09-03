@@ -30,3 +30,4 @@ Let's say we selected two Genres: Adventure, Puzzle
 
 This applies to all other search functionality with Match system. They work identical. 
 
+![alt](https://i.gyazo.com/4c48f3411b54ba3fb99a27a3f58572dd.png)
