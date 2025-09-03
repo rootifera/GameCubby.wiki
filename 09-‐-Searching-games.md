@@ -1,33 +1,33 @@
-You have two options here, basic and advanced search. 
+You have two options here: basic and advanced search.  
 
-## Basic Search: 
+## Basic Search
 
-Basic search will give you a quick way of finding a game in your library. The name search will give you suggestions based on the game in your database. So if you type "Age" then you will see a list of games with "Age" in their name.
+Basic search gives you a quick way to find a game in your library. The name search will provide suggestions based on the games in your database. For example, if you type **Age**, you will see a list of games with "Age" in their name.  
 
 ![alt](https://i.gyazo.com/8252e80763dd2689e9de12c1e9534c00.png)
 
-You can also use year, platform and tags in your search. 
+You can also use year, platform, and tags in your search.  
 
 ![alt](https://i.gyazo.com/6f7ef45ad65af4866c7b14b54be5b0ee.png)
 
-On the search results you can hover over a game cover image to get location information of this game without accessing the game details page.
+In the search results, you can hover over a game’s cover image to see its location information without opening the game details page.  
 
 ![alt](https://i.gyazo.com/e8e314162503703835ef37be8516b342.png)
 
-## Advanced Search:
+## Advanced Search
 
-As you would expect, this is where advanced search happens. You can search anything and everything about a game, games, collections, games with a specific tag. You can also use "match" system for more detailed searches. 
+As expected, this is where advanced search happens. You can search anything and everything about a game: games, collections, games with a specific tag, etc. You can also use the **match system** for more detailed searches.  
 
-### Match system: 
+### Match System
 
-There are three match options, any - all - exact. 
+There are three match options: **any**, **all**, and **exact**.  
 
-Let's say we selected two Genres: Adventure, Puzzle
+Example: You select two genres: Adventure, Puzzle.  
 
-**Any:** Will bring any game if they have at least one of these genres. There can be more genres attached to the games, they will be ignored. 
-**All:** Will bring any game with both Adventure and Puzzle genres. There can be more genres attached to the games, they will be ignored. 
-**Exact:** Will bring any game with exactly Adventure and Puzzle genres. There can be **no** more genres attached to the games.  
+- **Any:** Will return any game that has at least one of these genres. Other genres may also be attached to the game.  
+- **All:** Will return any game that has both Adventure and Puzzle. Other genres may also be attached.  
+- **Exact:** Will return only games with exactly Adventure and Puzzle, with no other genres attached.  
 
-This applies to all other search functionality with Match system. They work identical. 
+This logic applies to all other search fields that support the match system. They all work the same way.  
 
 ![alt](https://i.gyazo.com/4c48f3411b54ba3fb99a27a3f58572dd.png)
