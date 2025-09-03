@@ -1,18 +1,8 @@
-Welcome to the GameCubby wiki!
+# Welcome to the GameCubby Wiki! 
 
-## Content
+This wiki is divided into sections to make it easier to follow.  
+I hope you find the documentation helpful as you set up and use GameCubby.  
 
-01 - Intro and Overview\
-02 - Installation\
-03 - First run and IGDB API Key\
-04 - Working with Locations\
-05 - Adding a game\
-06 - Updating a game\
-07 - Deleting a game\
-08 - Sync metadata\
-09 - Searching games\
-10 - File Manager\
-11 - Data Export\
-12 - Backup and Restore\
-13 - Updating\
-14 - Server Migration
+If you ever get stuck or run into an issue, please open an issue on GitHub. I’ll do my best to help as soon as I can.  
+
+Thanks for checking out GameCubby!
