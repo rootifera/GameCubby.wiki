@@ -22,10 +22,10 @@ want to know **where everything is** as well as **what games we own**.
 We also want to manage patches, save files, screenshots, and other files
 related to each game.
 
-For example:\
-- We have a shelf.\
-- It has two boxes on it.\
-- The first box has *FIFA 96* and *FIFA 97*.\
+For example:
+- We have a shelf.
+- It has two boxes on it.
+- The first box has *FIFA 96* and *FIFA 97*.
 - The second box has *NBA Live 96*, *NBA Live 97*, and *NBA Live 98*.
 
 In this case, our library would look like this:
@@ -43,9 +43,9 @@ This way, we know exactly where each game is.
 
 Game metadata comes from the **IGDB API**, so most of the time you won't
 need to enter much manually. The main fields you may want to set are:\
-- **Location**\
-- **Tags**\
-- **Condition**\
+- **Location**
+- **Tags**
+- **Condition**
 - **Order**
 
 These are all optional. If you don't care about location and just want
