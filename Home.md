@@ -2,7 +2,7 @@ Welcome to the GameCubby wiki!
 
 ## Content
 
-- Intro
+- Intro and Overview
 - Installation
 - First run
 - Working with Locations
