@@ -8,13 +8,13 @@ This is the fastest way of adding a game. You can use the search box under IGDB 
 
 Once you finish searching and found your game, if you wish to add the game into your library, you can click view or the game's name or cover image. This will bring a short form. In the form you will have a description of the game you are adding and few things to select. 
 
-**Platform: **
+**Platform:**
 
 This will be a list of platforms supported by this game. You need to select the ones you have in your library. For example, you might have Need for Speed Underground for PC and Playstation. You need to select PC if you are adding the PC version. Later if you want to add your Playstation version, you will need to Add a new game, search for Need for Speed Underground, and then select playstation in the platform. So, long story short, this is the platform of the game you are adding into your library. 
 
 In some occasions games will support multiple platform. For example most Blizzard games in physical discs comes as Windows and Mac versions included. In this case you can select PC and Mac in the platform. 
 
-**Location: **
+**Location:**
 
 If you are using the location system, you can choose the location where you're going to store the game. This is optional but I would recommend giving it a try. 
 
