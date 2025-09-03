@@ -1,6 +1,6 @@
 Welcome to the GameCubby wiki!
 
-Content
+## Content
 
 - Intro
 - Installation
